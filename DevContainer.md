@@ -79,6 +79,13 @@ but once it is set up, no Internet connection is required.
 - On the right-hand side of the command palette, the hotkey of the corresponding command will be shown, 
   so you can execute the command without opening the command palette every time
 
+## Troubleshooting
+
+If you encounter any issues while setting up your development environment, please read
+[Troubleshooting - Environment Setup](./Troubleshooting-%E2%80%90-Environment-Setup).
+
+If none of those solutions helped, please make a post on Ed, or message the TA directly.
+
 ## Setup development environment without using the devcontainer
 
 You may also follow the instructions here: https://coq.inria.fr/opam-using.html to install Coq manually on your local machine.
