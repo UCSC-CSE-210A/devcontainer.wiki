@@ -63,7 +63,7 @@ but once it is set up, no Internet connection is required.
 
 ## Some useful Coq related commands in VSCode
 
-(For more details: please see [VSCoq Legacy Extension in VSCode](./VSCoq-Legacy-Extension-in-VSCode))
+**(For more details: please see [VSCoq Legacy Extension in VSCode](./VSCoq-Legacy-Extension-in-VSCode))**
 
 - open the command palette in VSCode (https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette)
 - search for "Coq: "
