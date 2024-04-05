@@ -5,3 +5,4 @@ Welcome to the DevContainer wiki!
 - [DevContainer](./DevContainer)
 - [Troubleshooting - Environment Setup](./Troubleshooting-%E2%80%90-Environment-Setup)
 - [VSCoq Legacy Extension in VSCode](./VSCoq-Legacy-Extension-in-VSCode)
+- [Run `make HW_filename Test.vo` Command](./Run-%60make--HW_filename-Test.vo%60-Command)
