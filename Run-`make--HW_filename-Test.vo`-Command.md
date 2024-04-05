@@ -35,13 +35,16 @@ The result can be any of the following:
 - A list of pending axioms, containing unproven assumptions. In this case
   the exercise is considered complete, **if the axioms are all allowed**.
 
-For HW1, there is no axioms allowed, thus, for the screenshot shown below,
-none of the test case is considered complete.
+For HW1, there are no axioms allowed, thus, for the screenshot shown below,
+**none of the test cases is considered complete**.
 
 <img width="500" src="https://github.com/UCSC-CSE-210A/devcontainer/assets/12905747/6b27bac4-835d-448a-86e2-4c1b84be64c0">
 
+<br>
+<br>
+
 And for the screenshot shown below, the test cases are considered **complete**,
-since the result section is showing `Closed under the global context`
+<br> since the result section is showing `Closed under the global context`
 
 <img width="500" src="https://github.com/UCSC-CSE-210A/devcontainer/assets/12905747/c7806f1b-d614-48a6-abf1-f81302abb233">
 
