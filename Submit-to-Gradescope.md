@@ -12,7 +12,7 @@
 3. After you click `Upload`, you will see a message saying, "**HW1: Basics submitted successfully!**"
 4. Close that message, and on the same page, you may wait for the autograder to finish grading
 
-   <img width="700" src="https://github.com/UCSC-CSE-210A/devcontainer/assets/12905747/cb0cebdb-d4ce-4fef-9578-f318d76a7f7c">
+   <img width="500" src="https://github.com/UCSC-CSE-210A/devcontainer/assets/12905747/cb0cebdb-d4ce-4fef-9578-f318d76a7f7c">
 
 5. Once the autograder finishes grading, you will be able to see a report 
    showing what test cases passed, what test cases failed, 
