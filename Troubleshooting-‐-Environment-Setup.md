@@ -61,3 +61,16 @@
     - **[for Linux OS]** `~/.profile` file
     - **[for Linux OS, and if you use `bash` as default shell]** `~/.bashrc` file
     - **[for MacOS]** `~/.zprofile` file
+- VSCoq Legacy extension error message: `Could not start coqtop`
+  - Usually it's due to the same issue as mentioned above, so please following the
+    steps above to add command **eval \`opam config env\`** to the end of profile file
+  - Verify that in any newly opened terminals, you can run `coqc --version` directly
+    without any issue
+  - Now, it's very important to restart the VSCode
+    - The VSCode was opened before `coqc` is added to `PATH`, so extensions in 
+      VSCode can't find `coqc` and `coqtop` yet
+    - After restart VSCode, it will load in the latest `PATH` variable, and then
+      extensions in VSCode and now find the `coqc` and `coqtop`
+    - For Mac, closing the VSCode window is not enough, since VSCode process is still
+      running in background, so it's required to right click VScode to `quit` the process
+    - If you are not sure, reboot the computer will also help
