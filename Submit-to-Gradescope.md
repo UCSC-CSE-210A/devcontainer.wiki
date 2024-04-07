@@ -21,5 +21,5 @@
    <img width="700" src="https://github.com/UCSC-CSE-210A/devcontainer/assets/12905747/d2c18157-c757-4a96-95dd-838d772e3567">
 
 6. If you are not satisfied with your score. You can make changes to your code, 
-   test locally, and when you are confident, submit again to Gradescope and 
-   see what score you get for the new submission.
+   test locally, and when you are confident, submit again **(before the due date)** 
+   to Gradescope and see what score you get for the new submission.
