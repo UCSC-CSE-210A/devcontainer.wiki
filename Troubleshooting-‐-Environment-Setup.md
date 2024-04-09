@@ -1,3 +1,18 @@
+## VSCode in General
+
+- VSCoq Legacy Extension Shows Error Message: 
+  `Error: Cannot find a physical path bound to logical path Basics with prefix LF.`
+  - Please create a file named `_CoqProject` under the root of the git repo with the following content
+
+    ```
+    -Q ./lf/full  LF
+    -Q ./plf/full PLF
+    ```
+
+  - (it should look the same as: https://github.com/UCSC-CSE-210A/cse-210a-sf/blob/main/_CoqProject)
+  - After this file is created and saved, **fully restart VSCode**, 
+    so that the VSCoq Legacy extension will load in this new file
+
 ## When using Dev Container locally
 
 - **[Common issue on Linux OS]** Docker needs root or sudo permission to start
