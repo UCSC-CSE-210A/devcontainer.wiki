@@ -14,6 +14,10 @@
     please remember to reset it to default, otherwise, this fix might not work
   - After this file is created and saved, **fully restart VSCode**, 
     so that the VSCoq Legacy extension will load in this new file
+  - Please also note that the functionality of the VSCoq extension depends 
+    on the compiled *.vo files, so please refer to 
+    [Run `make HW_filename Test.vo` Command](./Run-%60make--HW_filename-Test.vo%60-Command)
+    to compile the source of the previous homework.
 
 ## When using Dev Container locally
 
