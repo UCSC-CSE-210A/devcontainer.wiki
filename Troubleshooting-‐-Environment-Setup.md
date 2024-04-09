@@ -10,6 +10,8 @@
     ```
 
   - (it should look the same as: https://github.com/UCSC-CSE-210A/cse-210a-sf/blob/main/_CoqProject)
+  - If you attempted fixing this issue by changing the settings of the extension, 
+    please remember to reset it to default, otherwise, this fix might not work
   - After this file is created and saved, **fully restart VSCode**, 
     so that the VSCoq Legacy extension will load in this new file
 
