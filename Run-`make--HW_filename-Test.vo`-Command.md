@@ -48,3 +48,11 @@ And for the screenshot shown below, the test cases are considered **complete**,
 
 <img width="500" src="https://github.com/UCSC-CSE-210A/devcontainer/assets/12905747/c7806f1b-d614-48a6-abf1-f81302abb233">
 
+<br>
+<br>
+
+And the example (from HW1) below shows the test case, `negation_fn_applied_twice`, is a manually graded question.
+
+<img width="400" src="https://github.com/UCSC-CSE-210A/devcontainer/assets/12905747/df781ee2-2cac-4f14-a000-fd22bc0e57d2">
+<img width="400" src="https://github.com/UCSC-CSE-210A/devcontainer/assets/12905747/baf162ae-fe9c-4b81-a7a7-88f23966368a">
+
